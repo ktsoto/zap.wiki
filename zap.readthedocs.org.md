@@ -1,1 +1,0 @@
-The documentation can be found at: [readthedocs](http://zap.readthedocs.org/en/latest/)
