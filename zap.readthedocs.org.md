@@ -1,1 +1,1 @@
-The documentation can be found at: [zap.readthedocs.org](zap.readthedocs.org)
+The documentation can be found at: [readthedocs](zap.readthedocs.org)
